@@ -1,0 +1,45 @@
+.saved-location-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+
+  margin-top: auto;
+}
+
+.weather-refresh-button {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.weather-refresh-button:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.weather-remove-button {
+  background-color: #351c20;
+  border-color: #693138;
+  color: #f87171;
+}
+
+.weather-remove-button:hover {
+  background-color: #492127;
+  border-color: #991b1b;
+}
+
+.saved-location-error {
+  padding: 10px 12px;
+
+  background-color: #351c20;
+  border: 1px solid #693138;
+  border-radius: 8px;
+
+  color: #f87171;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 360px) {
+  .saved-location-actions {
+    grid-template-columns: 1fr;
+  }
+}

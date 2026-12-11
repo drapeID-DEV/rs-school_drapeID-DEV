@@ -1,0 +1,1 @@
+export { SavedLocationsList } from './SavedLocationsList';
