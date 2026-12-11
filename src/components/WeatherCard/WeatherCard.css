@@ -1,0 +1,14 @@
+.weather-save-button {
+  width: 100%;
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.weather-save-button span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.weather-save-button:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
