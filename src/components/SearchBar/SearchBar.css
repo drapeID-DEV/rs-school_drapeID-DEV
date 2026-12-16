@@ -1,0 +1,124 @@
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  width: 100%;
+  max-width: 800px;
+  padding: 16px;
+
+  background-color: #18181b;
+  border: 1px solid #303036;
+  border-radius: 16px;
+}
+
+.search-bar input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 16px;
+
+  background-color: #09090b;
+  border: 1px solid #3f3f46;
+  border-radius: 10px;
+
+  color: #fafafa;
+  font-size: 14px;
+
+  transition: border-color 150ms ease;
+}
+
+.search-bar input::placeholder {
+  color: #71717a;
+}
+
+.search-bar input:focus {
+  border-color: #2563eb;
+  outline: 2px solid rgba(37, 99, 235, 0.2);
+}
+
+.search-bar select {
+  height: 46px;
+  padding: 0 12px;
+
+  background-color: #27272a;
+  border: 1px solid #3f3f46;
+  border-radius: 10px;
+
+  color: #d4d4d8;
+  font-size: 14px;
+
+  cursor: pointer;
+  color-scheme: dark;
+}
+
+.search-bar select:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+.search-bar select option {
+  background-color: #27272a;
+  color: #fafafa;
+}
+
+.search-bar button {
+  height: 46px;
+  min-width: 140px;
+  padding: 0 20px;
+
+  background-color: #2563eb;
+  border: 1px solid transparent;
+  border-radius: 10px;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.search-bar button:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.search-bar button:disabled {
+  background-color: #27272a;
+  border-color: #3f3f46;
+  color: #a1a1aa;
+
+  cursor: not-allowed;
+}
+
+.search-bar button:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .search-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .search-bar input {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .search-bar select,
+  .search-bar button {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 340px) {
+  .search-bar {
+    grid-template-columns: 1fr;
+  }
+}

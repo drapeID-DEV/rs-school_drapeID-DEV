@@ -1,0 +1,14 @@
+html {
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color-scheme: dark;
+}
+
+body {
+  background-color: #09090b;
+  color: #fafafa;
+}
+
+#root {
+  min-height: 100vh;
+}
