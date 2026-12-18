@@ -1,0 +1,23 @@
+.character-status-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #a1a1aa;
+  font-size: 0.875rem;
+}
+
+.character-status-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #71717a;
+}
+
+.character-status-dot.alive {
+  background-color: #22c55e;
+}
+
+.character-status-dot.dead {
+  background-color: #ef4444;
+}

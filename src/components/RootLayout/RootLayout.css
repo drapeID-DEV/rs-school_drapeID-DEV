@@ -1,0 +1,22 @@
+.root-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  max-width: 1440px;
+  min-height: 100vh;
+  margin-inline: auto;
+  padding: 24px;
+}
+
+.root-layout-content {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .root-layout {
+    gap: 16px;
+    padding: 12px;
+  }
+}
