@@ -1,0 +1,35 @@
+.character-details-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.character-details-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 16px;
+  background-color: #27272a;
+  border-radius: 8px;
+}
+
+.character-details-info-item dt {
+  color: #a1a1aa;
+  font-size: 0.75rem;
+}
+
+.character-details-info-item dd {
+  margin: 0;
+  color: #fafafa;
+  font-size: 0.875rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 360px) {
+  .character-details-info {
+    grid-template-columns: 1fr;
+  }
+}
