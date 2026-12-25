@@ -15,14 +15,24 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App.tsx';
+import { Provider } from 'react-redux';
+import { setupStore } from './store/store.ts';
+import { ThemeProvider } from './providers/ThemeProvider.tsx';
+import './styles/global.css';
 
 const rootElement = document.querySelector('#root');
 if (!rootElement) {
   throw new Error('Root element #root was not found in index.html');
 }
 
+const store = setupStore();
+
 createRoot(rootElement).render(
   <StrictMode>
-    <App />
+    <Provider store={store}>
+      <ThemeProvider>
+        <App />
+      </ThemeProvider>
+    </Provider>
   </StrictMode>,
 );

@@ -1,0 +1,31 @@
+.products-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.products-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.products-page-title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+  color: var(--color-text);
+}
+
+.products-page-count {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 480px) {
+  .products-page-title {
+    font-size: 24px;
+  }
+}
